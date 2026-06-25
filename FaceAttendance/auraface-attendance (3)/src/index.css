@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom override mapping for a vibrant, modern Indigo-Violet brand identity */
+  --color-indigo-50: #f4f3ff;
+  --color-indigo-100: #e0e0ff;
+  --color-indigo-150: #ded8ff;
+  --color-indigo-200: #cac8fe;
+  --color-indigo-250: #b3b0fc;
+  --color-indigo-300: #8f8bfb;
+  --color-indigo-400: #6a64f9;
+  --color-indigo-500: #4e47f3;
+  --color-indigo-550: #4230eb;
+  --color-indigo-600: #4c30e0;
+  --color-indigo-650: #3f22c9;
+  --color-indigo-700: #3312b2;
+  --color-indigo-705: #290a99;
+  --color-indigo-900: #1b0e5d;
+
+  --color-violet-50: #faf5ff;
+  --color-violet-100: #f3e8ff;
+  --color-violet-200: #e9d5ff;
+  --color-violet-300: #d8b4fe;
+  --color-violet-400: #c084fc;
+  --color-violet-500: #a855f7;
+  --color-violet-600: #9333ea;
+  --color-violet-700: #7e22ce;
+  --color-violet-800: #6b21a8;
+  --color-violet-900: #581c87;
+
+  --shadow-sm: 0 2px 8px -1px rgba(99, 102, 241, 0.05), 0 1px 3px 0 rgba(99, 102, 241, 0.02);
+  --shadow-md: 0 6px 20px -4px rgba(99, 102, 241, 0.1), 0 4px 12px -2px rgba(99, 102, 241, 0.04);
+  --shadow-lg: 0 12px 32px -4px rgba(99, 102, 241, 0.14), 0 8px 16px -4px rgba(99, 102, 241, 0.06);
+  --shadow-xl: 0 20px 48px -6px rgba(99, 102, 241, 0.18), 0 12px 24px -6px rgba(99, 102, 241, 0.08);
+}
+
+@layer utilities {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.68) !important;
+    backdrop-filter: blur(16px) saturate(120%) !important;
+    -webkit-backdrop-filter: blur(16px) saturate(120%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.6) !important;
+    box-shadow: 0 10px 30px -5px rgba(99, 102, 241, 0.06), 0 4px 12px -2px rgba(99, 102, 241, 0.03) !important;
+  }
+  
+  .glass-card-dark {
+    background: rgba(15, 23, 42, 0.72) !important;
+    backdrop-filter: blur(18px) saturate(110%) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(110%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    box-shadow: 0 12px 36px 0 rgba(0, 0, 0, 0.3) !important;
+  }
+
+  .glow-blue {
+    box-shadow: 0 0 24px rgba(99, 102, 241, 0.35);
+  }
+
+  .glow-emerald {
+    box-shadow: 0 0 24px rgba(16, 185, 129, 0.35);
+  }
+  
+  .glow-rose {
+    box-shadow: 0 0 24px rgba(244, 63, 94, 0.35);
+  }
+
+  /* Premium interactive hover focus effects */
+  .glass-hover {
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .glass-hover:hover {
+    background: rgba(255, 255, 255, 0.78) !important;
+    border-color: rgba(139, 92, 246, 0.4) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 40px -6px rgba(139, 92, 246, 0.1), 0 6px 16px -4px rgba(139, 92, 246, 0.05) !important;
+  }
+}
+

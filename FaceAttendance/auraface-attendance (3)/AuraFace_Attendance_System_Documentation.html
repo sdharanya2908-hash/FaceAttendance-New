@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AuraFace Attendance System - Official Client Documentation</title>
+  <style>
+    /* Styling optimized for both web browsers and Microsoft Word conversion */
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      line-height: 1.6;
+      color: #333333;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background-color: #fdfdfd;
+    }
+    
+    /* Cover Page Feel */
+    .cover-container {
+      border: 2px solid #4e47f3;
+      padding: 40px;
+      margin-bottom: 50px;
+      background: #fafaff;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(78, 71, 243, 0.08);
+    }
+    
+    .cover-title {
+      font-size: 32px;
+      color: #290a99;
+      margin: 0 0 10px 0;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    
+    .cover-subtitle {
+      font-size: 18px;
+      color: #4e47f3;
+      margin: 0 0 30px 0;
+      font-weight: 600;
+    }
+
+    .meta-box {
+      border-top: 1px solid #cac8fe;
+      padding-top: 20px;
+      margin-top: 30px;
+      font-size: 13px;
+      color: #555555;
+      text-align: left;
+      display: inline-block;
+    }
+    
+    /* Headings */
+    h1, h2, h3, h4 {
+      color: #290a99;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    h1 {
+      border-bottom: 2px solid #4e47f3;
+      padding-bottom: 8px;
+      margin-top: 40px;
+      font-size: 24px;
+    }
+
+    h2 {
+      border-bottom: 1px solid #cac8fe;
+      padding-bottom: 6px;
+      margin-top: 30px;
+      font-size: 20px;
+    }
+
+    h3 {
+      color: #4c30e0;
+      font-size: 16px;
+      margin-top: 20px;
+    }
+    
+    /* Document Elements */
+    p {
+      margin: 10px 0 15px 0;
+      font-size: 14px;
+      text-align: justify;
+    }
+
+    ul, ol {
+      margin: 10px 0 20px 25px;
+      font-size: 14px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* Key Terms Highlighting */
+    strong {
+      color: #1b0e5d;
+    }
+
+    /* Styled Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 13.5px;
+    }
+
+    th, td {
+      border: 1px solid #cac8fe;
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f4f3ff;
+      color: #290a99;
+      font-weight: bold;
+    }
+
+    tr:nth-child(even) {
+      background-color: #fafaff;
+    }
+
+    /* Warning & Tips Callouts */
+    .callout {
+      border-left: 4px solid #4e47f3;
+      background-color: #f4f3ff;
+      padding: 15px;
+      margin: 20px 0;
+      border-radius: 0 8px 8px 0;
+      font-size: 13.5px;
+    }
+
+    .callout-title {
+      font-weight: bold;
+      color: #290a99;
+      margin-bottom: 5px;
+    }
+
+    code {
+      font-family: 'Consolas', 'Courier New', monospace;
+      background-color: #f1eeff;
+      color: #4230eb;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+
+    pre {
+      font-family: 'Consolas', 'Courier New', monospace;
+      background-color: #f5f4fd;
+      border: 1px solid #ded8ff;
+      padding: 15px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 13px;
+      margin: 15px 0;
+    }
+
+    /* MS Word Page Break */
+    .page-break {
+      page-break-before: always;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cover Page Section -->
+  <div class="cover-container">
+    <div class="cover-title">AURAFAСE ATTENDANСE</div>
+    <div class="cover-subtitle">Interactive Biometric Monitoring & Smart Notification System</div>
+    <p style="text-align: center; font-size: 15px; color: #555555; max-width: 600px; margin: 0 auto 30px auto;">
+      An enterprise-grade attendance solution built with advanced virtual neural mapping, multi-department academic registers, integrated MySQL workbench simulation, and automated dual-channel carrier alert networks.
+    </p>
+    
+    <div class="meta-box">
+      <strong>Product Version:</strong> 2.4.0 (Enhanced Premium)<br>
+      <strong>Visual Theme:</strong> Vibrant Glassmorphism Indigo-Violet Theme<br>
+      <strong>Prepared For:</strong> Institutional Clients & Operations Engineering<br>
+      <strong>Status:</strong> Ready for Production Setup Handover
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <!-- Table of Contents -->
+  <h1>1. Table of Contents</h1>
+  <ul>
+    <li><strong>1. Table of Contents</strong></li>
+    <li><strong>2. Product Overview & Key Features</strong></li>
+    <li><strong>3. New Visual Design & Aesthetics</strong></li>
+    <li><strong>4. Main Systems & Modules</strong>
+      <ul>
+        <li>4.1. Biometric CCTV Scanner</li>
+        <li>4.2. Manual Attendance Registry</li>
+        <li>4.3. Bento Directory & Profile Insights Drawer</li>
+        <li>4.4. Relational MySQL Workbench Console</li>
+        <li>4.5. Smart Dual-Gateway Notification Engine</li>
+      </ul>
+    </li>
+    <li><strong>5. Roles and Privileges</strong></li>
+    <li><strong>6. Installation & Deployment Guide</strong></li>
+    <li><strong>7. Managing Alerts & Carrier Gateways</strong></li>
+    <li><strong>8. Exporting Reports & Admin Handover</strong></li>
+  </ul>
+
+  <!-- 2. Product Overview -->
+  <h1>2. Product Overview & Key Features</h1>
+  <p>
+    The <strong>AuraFace Attendance System</strong> represents a milestone in academic attendance modernization. It removes paper rosters, reduces administrative overhead, and provides an instantly actionable framework for student accountability. By pairing lightweight biometric interface simulation with dynamic carrier-level notification schemes, AuraFace keeps the Department, Head of Department (HOD), and individual Parents entirely in sync.
+  </p>
+  
+  <h3>Key Capabilities Available in Handover Release:</h3>
+  <ul>
+    <li><strong>On-Feed Neural Face Capture:</strong> Grants the hardware CCTV camera module dynamic tracking capability, instantly running facial grid bounding overlays over live student targets.</li>
+    <li><strong>Automated Deficiency Tracking:</strong> Identifies any student holding a cumulative attendance rating below the institutional **75% minimum** rule and tags them with visual high-priority warnings.</li>
+    <li><strong>Smart Custom Alerts:</strong> Dynamically checks and alters warning dispatch templates based on the user-selected Day Session Format (Full-Day vs. Half-Day absence profiles).</li>
+    <li><strong>Relational DB Transparency:</strong> Features an embedded simulated relational database workbench, demonstrating live updates inside SQL registers in real-time when changes are made.</li>
+  </ul>
+
+  <!-- 3. New Visual Design -->
+  <h1>3. New Visual Design & Aesthetics</h1>
+  <p>
+    As requested in the latest aesthetic refactoring cycles, the AuraFace user experience has been upgraded from static flat cards to a premium, immersive **Indigo-Violet theme with glassmorphism detailing**:
+  </p>
+  <ul>
+    <li><strong>Interactive Glassmorphism Cards:</strong> Every main panel utilizes balanced translucency, fine-tuned satin white styling, light-scattering background blurs, and border glows to achieve a futuristic dark-card or bright-card look.</li>
+    <li><strong>Micro-Interactions (Glass-Hover):</strong> Primary panels and action controls respond to mouse clicks and desktop drag alignments with fluid animations, custom translation offsets, and premium shadow expansions.</li>
+    <li><strong>Vibrant Indigo-Violet Palette:</strong> Utilizes highly legible, modern display typography (Space Grotesk & Inter) combined with vibrant shades of deep Indigo, Violet accents, and Emerald indicators to offer excellent visual contrast.</li>
+  </ul>
+
+  <div class="page-break"></div>
+
+  <!-- 4. Main Systems & Modules -->
+  <h1>4. Main Systems & Modules</h1>
+  
+  <h2>4.1. Biometric CCTV Scanner</h2>
+  <p>
+    The automatic biometric terminal simulates an enterprise security feed. Once camera permissions are approved, it logs matches against mapped student face-tokens. It allows users to schedule academic subject periods (Hours 1–6) alongside dedicated lecture staffs, logging matches onto the terminal log in real-time.
+  </p>
+
+  <h2>4.2. Manual Attendance Registry</h2>
+  <p>
+    For lecture rooms not covered by CCTV feeds, faculty can make use of the **Manual Attendance page**. Selecting a department (CSE, IT, ECE, EEE, MECH) and a target date dynamically loads active student records. A single, distinct click on green (Present) or red (Absent) badges instantly logs status changes on the database layer.
+  </p>
+
+  <h2>4.3. Bento Directory & Profiles Insight Drawer</h2>
+  <p>
+    Students are arranged on a clean bento grid. Each student has a dedicated profile detailing their overall attendance status. Clicking any profile pulls out an off-canvas **Detailed Insights Drawer** featuring:
+  </p>
+  <ul>
+    <li>Interactive attendance indicators and past logs.</li>
+    <li>Emergency alert dispatch controls.</li>
+    <li>**Toggle Session Format Switcher:** Allows staff to select between <code>Full-Day Absent</code> or <code>Half-Day Absent</code> notice styles before triggering alerts.</li>
+  </ul>
+
+  <h2>4.4. Relational MySQL Workbench Console</h2>
+  <p>
+    Designed for operations administrators, the simulated SQL workbench translates every interactive event in the system (marking someone present, adding a student, dropping staff) into live DML queries. It contains schema trees for:
+  </p>
+  <pre>-- Simulated relational database structure
+CREATE TABLE students (
+  id VARCHAR(20) PRIMARY KEY,
+  name VARCHAR(100),
+  department VARCHAR(10)
+);
+
+CREATE TABLE attendance_logs (
+  student_id VARCHAR(20),
+  date DATE,
+  session_mode VARCHAR(20),
+  status VARCHAR(10)
+);</pre>
+
+  <h2>4.5. Smart Dual-Gateway Notification Engine</h2>
+  <p>
+    Attendance systems are only as good as their communication channels. AuraFace features a unique, powerful notification matrix:
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>Channel</th>
+        <th>Target Recipient</th>
+        <th>Delivery Mechanics</th>
+        <th>Message Template Preset</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Simulated SMS</strong></td>
+        <td>Parent & HOD Phone</td>
+        <td>On-screen virtual smartphone simulation with custom audio alerts.</td>
+        <td>"Parent today your daughter or son [Name] absent" / "HOD Dept Alert: student marked ABSENT"</td>
+      </tr>
+      <tr>
+        <td><strong>Direct WhatsApp Link</strong></td>
+        <td>Parent Mobile</td>
+        <td>Bypasses SMS credit blockages by launching direct WhatsApp Click-to-Chat window.</td>
+        <td>"Parent today your daughter or son [Name] absent"</td>
+      </tr>
+      <tr>
+        <td><strong>Direct WhatsApp Link</strong></td>
+        <td>HOD Office Mobile</td>
+        <td>Bypasses SMS credit blockages by launching direct WhatsApp Click-to-Chat window to HOD.</td>
+        <td>"AuraFace HOD Alert: Student [Name] is ABSENT... Parent SMS alerted."</td>
+      </tr>
+      <tr>
+        <td><strong>Live Carrier SMS</strong></td>
+        <td>Physical Mobiles</td>
+        <td>Dispatches genuine SMS alerts via active Twilio Gateway configuration.</td>
+        <td>Custom template mapping corresponding to Session Mode.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+
+  <!-- 5. Roles and Privileges -->
+  <h1>5. Roles and Privileges</h1>
+  <p>
+    Authentication states provide secure separation of roles:
+  </p>
+  <ol>
+    <li>
+      <strong>System Administrator / HOD:</strong>
+      <ul>
+        <li>Enrolls new staff and manages faculty registers.</li>
+        <li>Adds, updates, or deletes student profiles from the academic master records.</li>
+        <li>Accesses full PDF and table print reports for institutional archives.</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Faculty Academic Staff:</strong>
+      <ul>
+        <li>Launches automated face recognition CCTV scanners.</li>
+        <li>Manually marks daily period attendance boards.</li>
+        <li>Triggers parent-teacher SMS or direct WhatsApp emergency notification alerts.</li>
+      </ul>
+    </li>
+  </ol>
+
+  <!-- 6. Installation & Deployment Guide -->
+  <h1>6. Installation & Deployment Guide</h1>
+  <div class="callout">
+    <div class="callout-title">Handover Deployment Note</div>
+    This application is fully responsive. To pass the files over to the client, bundle them as static standalone directories or keep the Node.js server containerized.
+  </div>
+  
+  <h3>Step-by-Step Setup:</h3>
+  <ol>
+    <li>Extract the project ZIP folder into the target host server.</li>
+    <li>Execute <code>npm install</code> to install package schemas.</li>
+    <li>To initiate development testing: <code>npm run dev</code></li>
+    <li>To compile the production build: <code>npm run build</code></li>
+  </ol>
+
+  <!-- 7. Managing Alerts & Carrier Gateways -->
+  <h1>7. Managing Alerts & Carrier Gateways</h1>
+  <p>
+    To configure the live Twilio gateway so that real SMS text messages are broadcasted to parents' regular mobile carrier networks:
+  </p>
+  <ol>
+    <li>Navigate to the **Student Directory and Profiles** module.</li>
+    <li>Click the **SMS Carrier Configurator** toggle at the top panel.</li>
+    <li>Change the mode from <code>Simulation Mode</code> to <code>Twilio Gateway</code>.</li>
+    <li>Provide your live Twilio Account credentials (Account SID, Auth Token, and Sender Mobile Number).</li>
+    <li>Click **Save Configurations**. The engine will immediately use these APIs when triggering emergency buttons.</li>
+  </ol>
+
+  <!-- 8. Exporting Reports & Admin Handover -->
+  <h1>8. Exporting Reports & Admin Handover</h1>
+  <p>
+    When ready to hand reports to institutional boards, use the **Reports & Analytics panel**:
+  </p>
+  <ul>
+    <li>Filter data by Department and Month, or look at deficient students falling under the 75% limit.</li>
+    <li>Click **Print Sheet & Export PDF**. The system applies a customized print style layout to strip away navigation clutter and output a clean table fit for paper filing.</li>
+  </ul>
+
+  <hr style="margin-top: 50px; border: 0; border-top: 1px solid #ded8ff;">
+  <p style="text-align: center; font-size: 11px; color: #8f8bfb;">
+    AuraFace Attendance System &copy; 2026. All Rights Reserved. Technical handover build.
+  </p>
+
+</body>
+</html>

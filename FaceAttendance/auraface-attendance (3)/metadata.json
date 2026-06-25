@@ -1,0 +1,6 @@
+{
+  "name": "AuraFace Attendance",
+  "description": "Premium Face Recognition & Manual College Attendance System with Comprehensive Reporting, Profile Insights, and Multi-role Portals.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
